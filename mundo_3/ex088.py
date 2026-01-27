@@ -1,0 +1,2 @@
+#tupla única com nome de produtos e seus preços na sequência; listagem de preço organizando dados em forma tabular
+mercado = ('pão', 3.65, 'macarrão', 5.98, 'feijão', 4.97, 'arroz', 3.99, 'waffer', 2.99, 'tomate', 2.58, 'laranja', 3.47, 'alface', 1.99, 'sabão em pó', 23.74, 'detergente', 1.98)

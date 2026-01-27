@@ -1,0 +1,1 @@
+#tupla com palavras, vogais das palavras

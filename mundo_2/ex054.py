@@ -1,4 +1,4 @@
-#laços de repetição, iterações
+#laços de repetição, iterações com FOR
 for c in range(0, 6): #laço simples
     print('oi')
 print('fim')
