@@ -1,1 +1,2 @@
 # exercicios-python
+# Gustavo Guanaraba
